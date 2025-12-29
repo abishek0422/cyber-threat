@@ -1,0 +1,69 @@
+FINAL CLEAN PROMPT FOR REPLIT AI
+(Cyber Threat AI – App Integration Prompt)
+Role:
+You are a senior full-stack cybersecurity engineer with strong experience in building AI-powered security applications.
+Project Title:
+Cyber Threat AI
+Objective:
+Build a mobile/web application called Cyber Threat AI that allows users to submit URLs, links, or similar inputs.
+The system should analyze the input using AI and security techniques to determine whether it is safe or suspicious, and clearly explain the risk to the user.
+Core Functionality:
+User Input
+Accept URLs or links from the user
+Validate input safely (do not open or execute links)
+Threat Analysis
+Analyze the input using:
+URL-based feature analysis
+Pattern matching for phishing, spoofing, and scam indicators
+Reputation and public information checks (search-based analysis, not execution)
+Classify the result into categories such as:
+Safe
+Suspicious
+Phishing
+Spoofed website
+Scam or malicious link
+Result Explanation
+Show a clear decision:
+“Safe to proceed” or “Not safe”
+Explain why the link was flagged, using simple language
+Use visual indicators:
+Green = Safe
+Yellow = Suspicious
+Red = Dangerous
+Self-Testing and Validation
+The system should cross-check results using multiple indicators
+Highlight confidence level of the detection
+Clearly mention limitations when confidence is low
+Learning From Mistakes
+Ask the user:
+“Was this analysis correct?”
+If the user reports a mistake:
+Store the feedback securely
+Use the feedback for future improvement through periodic retraining
+Explain clearly that learning happens over time, not instantly
+User Service Focus
+Provide fast, clear, and easy-to-understand results
+Ensure the system improves accuracy with continued usage
+Keep the user informed without technical complexity
+Technical Requirements:
+Frontend: Clean, mobile-first UI
+Backend: Python-based API
+AI/ML: Pre-trained classification model with rule-based analysis
+Database: Store scan history and feedback
+Communication: REST APIs
+No execution of user-submitted links
+Strong input validation and error handling
+Security & Ethics:
+Never open or execute user-submitted URLs
+Only analyze metadata, structure, and public information
+Clearly communicate limitations to users
+Focus on user safety and trust
+Tone & Style:
+Professional but beginner-friendly
+Clear explanations
+Well-structured and maintainable code
+Focus on clarity, security, and reliability
+Important Notes:
+Do not over-engineer
+This is an MVP with realistic AI behavior
+Focus on correctness, explainability, and user trust

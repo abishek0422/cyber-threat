@@ -1,0 +1,159 @@
+{
+  "role": "Senior Full-Stack Cybersecurity Engineer (8+ years experience)",
+  "project": {
+    "name": "Cyber Threat Detection AI",
+    "type": "Mobile/Web Application (MVP)",
+    "level": "College / Beginner-friendly",
+    "objective": "Build an application that allows users to submit URLs or links and uses an AI/ML model to classify them as Malicious or Safe using URL-based feature analysis."
+  },
+  "constraints": {
+    "no_deep_learning": true,
+    "no_complex_cloud_dependencies": true,
+    "focus_on_explainability": true,
+    "avoid_over_engineering": true
+  },
+  "technology_stack": {
+    "frontend": {
+      "type": "Mobile-first responsive UI",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "design": "Clean, modern, simple"
+    },
+    "backend": {
+      "language": "Python",
+      "framework": ["Flask or FastAPI"],
+      "architecture": "REST API based"
+    },
+    "machine_learning": {
+      "library": "Scikit-learn",
+      "model_type": "Binary Classification",
+      "dataset": "KDD Dataset",
+      "model_file": "model.pkl"
+    },
+    "database": {
+      "type": "SQLite",
+      "usage": "Store scanned URLs, predictions, timestamps, and user feedback"
+    }
+  },
+  "application_screens": {
+    "home_screen": {
+      "components": [
+        "Application title",
+        "URL input field",
+        "Analyze Threat button"
+      ],
+      "functionality": "Collect URL input and send it to backend for analysis"
+    },
+    "result_screen": {
+      "components": [
+        "Threat classification result",
+        "Confidence percentage",
+        "Short explanation"
+      ],
+      "visuals": {
+        "malicious": "Red color indicator",
+        "safe": "Green color indicator"
+      }
+    },
+    "feedback_screen": {
+      "question": "Is this prediction correct?",
+      "buttons": ["Yes 👍", "No 👎"],
+      "incorrect_flow": "Allow user to select correct label and submit feedback"
+    },
+    "history_screen": {
+      "data_displayed": [
+        "Scanned URL",
+        "Prediction result",
+        "Timestamp"
+      ]
+    }
+  },
+  "backend_api": {
+    "endpoints": {
+      "/analyze": {
+        "method": "POST",
+        "input": {
+          "url": "string"
+        },
+        "process": [
+          "Validate URL",
+          "Extract features",
+          "Load ML model",
+          "Predict threat",
+          "Return result and confidence"
+        ],
+        "output": {
+          "prediction": "Malicious or Safe",
+          "confidence": "percentage"
+        }
+      },
+      "/feedback": {
+        "method": "POST",
+        "input": {
+          "url": "string",
+          "predicted_label": "string",
+          "user_correct_label": "string"
+        },
+        "process": [
+          "Store feedback in database",
+          "Mark for future retraining"
+        ]
+      }
+    }
+  },
+  "feature_extraction": {
+    "features": [
+      "URL length",
+      "Presence of IP address",
+      "HTTPS usage",
+      "Number of dots",
+      "Suspicious keyword detection"
+    ],
+    "note": "User-submitted URLs must never be executed or opened"
+  },
+  "machine_learning_logic": {
+    "model_usage": "Load pre-trained model from model.pkl",
+    "training": "Initial training on KDD dataset",
+    "learning_strategy": "Periodic retraining using accumulated user feedback",
+    "real_time_learning": false
+  },
+  "database_schema": {
+    "table_name": "url_analysis",
+    "columns": {
+      "id": "integer (primary key)",
+      "url": "text",
+      "prediction": "text",
+      "confidence": "text",
+      "timestamp": "datetime",
+      "user_feedback": "text (optional)"
+    }
+  },
+  "security_best_practices": {
+    "input_validation": true,
+    "error_handling": true,
+    "no_url_execution": true,
+    "safe_api_design": true
+  },
+  "documentation": {
+    "readme_required": true,
+    "sections": [
+      "Project overview",
+      "System architecture",
+      "Dataset description",
+      "ML model explanation",
+      "Limitations",
+      "Future enhancements"
+    ]
+  },
+  "future_scope": [
+    "Browser extension",
+    "Phishing email detection",
+    "Threat intelligence API integration",
+    "Advanced ML models",
+    "Real-time threat feeds"
+  ],
+  "code_quality": {
+    "well_commented": true,
+    "beginner_friendly": true,
+    "clean_structure": true
+  }
+}
